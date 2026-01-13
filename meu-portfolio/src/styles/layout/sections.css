@@ -1,0 +1,27 @@
+section {
+  min-height: 100vh;
+  padding: 120px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about h2,
+.projects h2,
+.contact h2 {
+  font-size: 2.4rem;
+  margin-bottom: 24px;
+}
+
+.about p {
+  max-width: 700px;
+  font-size: 1.05rem;
+  color: var(--text-soft);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  section {
+    padding: 100px 6%;
+  }
+}

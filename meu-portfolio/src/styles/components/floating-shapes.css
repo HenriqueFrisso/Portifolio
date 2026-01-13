@@ -1,0 +1,29 @@
+/* Container das shapes flutuantes */
+.floating-shapes {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none; /* Garante que você consiga clicar no que está atrás */
+  
+  /* Mude para -1 para garantir que fique atrás do fluxo normal do documento */
+  z-index: -1; 
+  
+  overflow: hidden; /* Evita barras de rolagem caso as shapes saiam da tela */
+  background-color: var(--bg); /* Opcional: define a cor de fundo aqui */
+}
+
+/* Garantia para o restante da aplicação */
+#root, .main-app-container {
+  position: relative;
+  z-index: var(--z-content); /* Usa sua variável (normalmente 1 ou superior) */
+}
+
+/* Shapes genéricas */
+.floating-shapes .shape {
+  position: absolute;
+  opacity: 0.2; /* Reduzi um pouco para não distrair do simulador */
+  background: linear-gradient(135deg, var(--primary), #9f7cff);
+  /* Garante que as formas herdem o z-index do pai */
+}

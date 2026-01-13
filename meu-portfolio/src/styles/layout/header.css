@@ -1,0 +1,49 @@
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 18px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(15, 15, 25, 0.6);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+
+  z-index: var(--z-header);
+}
+
+.header h1 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.header nav a {
+  margin-left: 24px;
+  color: var(--text-soft);
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.header nav a:hover {
+  color: var(--primary);
+}
+
+.header nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: var(--primary);
+  transition: width 0.3s;
+}
+
+.header nav a:hover::after {
+  width: 100%;
+}

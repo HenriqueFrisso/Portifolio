@@ -1,0 +1,44 @@
+.about-circle {
+  position: fixed;
+  top: 40px;
+  right: 40px;
+
+  width: 160px;
+  height: 160px;
+
+  display: flex;
+  align-items: center;
+  gap: 32px;
+
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+
+  background: linear-gradient(180deg, #1c1c25, #14141f);
+
+  z-index: var(--z-overlay);
+  pointer-events: auto;
+
+  box-shadow:
+    0 0 0 4px rgba(120, 120, 255, 0.4),
+    0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.about-avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.about-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-content {
+  max-width: 420px;
+  color: #fff;
+}

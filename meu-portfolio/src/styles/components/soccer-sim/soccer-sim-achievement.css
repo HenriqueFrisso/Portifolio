@@ -1,0 +1,54 @@
+:root {
+  --bg: #0b0b0f;
+  --bg-soft: #13131a;
+  --card: #1c1c25;
+  --primary: #4caf50;
+  --text: #ffffff;
+  --text-soft: #b5b5c3;
+  --border: rgba(255, 255, 255, 0.08);
+
+  --z-content: 1;
+  --z-overlay: 9999;
+  --z-header: 10000;
+}
+
+.soccer-sim-achievement {
+  margin-top: 30px;
+  padding: 24px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(76, 175, 80, 0.15);
+  color: var(--text);
+  max-width: 600px;
+  text-align: center;
+  
+  /* Animação pulsante ajustada para a cor primária */
+  animation: glow 3s infinite alternate ease-in-out;
+}
+
+.soccer-sim-achievement h3 {
+  color: var(--primary); /* Destaque no título com a cor primária */
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.soccer-sim-achievement p {
+  color: var(--text-soft); /* Texto de descrição mais suave */
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Efeito neon/pulsante adaptado para o novo esquema */
+@keyframes glow {
+  0% {
+    box-shadow: 0 10px 25px rgba(76, 175, 80, 0.1);
+    border-color: var(--border);
+  }
+  100% {
+    box-shadow: 0 15px 40px rgba(76, 175, 80, 0.35); /* Brilho verde mais intenso */
+    border-color: rgba(76, 175, 80, 0.4); /* Borda destaca em verde */
+  }
+}

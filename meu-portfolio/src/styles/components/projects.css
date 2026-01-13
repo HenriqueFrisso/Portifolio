@@ -1,0 +1,38 @@
+.projects {
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  margin-top: 40px;
+}
+
+.project-card {
+  background: linear-gradient(180deg, var(--card), #14141f);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+  cursor: pointer;
+
+  transition:
+    transform 0.35s,
+    box-shadow 0.35s,
+    border 0.35s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  border-color: rgba(124, 124, 255, 0.4);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.project-card h3 {
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+}
+
+.project-card p {
+  color: var(--text-soft);
+  font-size: 0.95rem;
+}

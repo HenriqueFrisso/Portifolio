@@ -1,0 +1,19 @@
+@import "./base/reset.css";
+@import "./base/variables.css";
+@import "./base/global.css";
+
+@import "./layout/header.css";
+@import "./layout/sections.css";
+@import "./layout/footer.css";
+
+@import "./components/about-circle.css";
+@import "./components/projects.css";
+@import "./components/contact.css";
+@import "./components/achievements.css";
+@import "./components/floating-shapes.css";
+
+@import "./components/soccer-sim/soccer-sim-achievement.css";
+@import "./components/soccer-sim/soccer-sim-desc.css";
+@import "./components/soccer-sim/soccer-sim-field.css";
+
+@import "./pages/home.css";

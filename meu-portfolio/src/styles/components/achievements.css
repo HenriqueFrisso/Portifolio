@@ -1,0 +1,110 @@
+/* ===== Section ===== */
+.achievements {
+  width: 100%;
+  min-height: 100vh;
+  padding: 100px 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+.achievements h2 {
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  background: linear-gradient(90deg, #7c7cff, #9f7cff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== Carousel ===== */
+.carousel-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.carousel-3d {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+/* ===== Card ===== */
+.achievement-card {
+  position: absolute;
+  width: 190px;
+  min-height: 110px;
+  padding: 22px;
+
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--card-color) 28%, #1c1c25),
+    #14141f
+  );
+
+  border-radius: 18px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  transition: box-shadow 0.3s ease;
+  will-change: transform, opacity;
+  isolation: isolate;
+}
+
+.achievement-card.active {
+  box-shadow:
+    0 25px 60px color-mix(in srgb, var(--card-color) 60%, transparent);
+}
+
+/* ===== Card Title ===== */
+.achievement-card h3 {
+  font-size: 1.1rem;
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ===== Description ===== */
+.achievement-description {
+  max-width: 600px;
+  margin-top: 20px;
+}
+
+.achievement-description p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--card-color) 80%, #ffffff);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .carousel-3d {
+    height: 160px;
+  }
+
+  .achievement-card {
+    width: 145px;
+    min-height: 85px;
+    padding: 14px;
+  }
+
+  .achievements h2 {
+    font-size: 2rem;
+  }
+
+  .achievement-description p {
+    font-size: 0.95rem;
+  }
+}

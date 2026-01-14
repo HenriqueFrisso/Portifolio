@@ -33,16 +33,16 @@ export default function About() {
       });
 
       /* ================= PARALLAX ================= */
-      gsap.to(containerRef.current, {
-        y: 900,
-        ease: "none",
-        scrollTrigger: {
-          trigger: "#scroll-root",
-          start: "top top",
-          end: "bottom bottom",
-          scrub: true,
-        },
-      });
+      // gsap.to(containerRef.current, {
+      //   y: 450,
+      //   ease: "none",
+      //   scrollTrigger: {
+      //     trigger: "#scroll-root",
+      //     start: "top top",
+      //     end: "bottom bottom",
+      //     scrub: true,
+      //   },
+      // });
 
       /* ================= HOVER ================= */
       hoverTl.current = gsap.timeline({ paused: true });

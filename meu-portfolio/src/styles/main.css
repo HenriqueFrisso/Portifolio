@@ -15,5 +15,6 @@
 @import "./components/soccer-sim/soccer-sim-achievement.css";
 @import "./components/soccer-sim/soccer-sim-desc.css";
 @import "./components/soccer-sim/soccer-sim-field.css";
+@import "./components/soccer-sim/soccer-sim-titles.css";
 
 @import "./pages/home.css";

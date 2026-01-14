@@ -34,7 +34,7 @@ export default function SoccerSimField() {
         { x: 580, y: 450 },
     ];
         const goalie = [
-        { x: 1150, y: 350 },
+        { x: 850, y: 350 },
         { x: 50, y: 350 },
     ];
 
@@ -187,7 +187,7 @@ export default function SoccerSimField() {
             key={`t1-${i}`}
             ref={(el) => (team1Ref.current[i] = el)}
             cx={p.x} cy={p.y} r="15"
-            fill="#c75252" stroke="#fff" strokeWidth="1"
+            fill="#b12a2a" stroke="#000000" strokeWidth="1"
           />
         ))}
 
@@ -197,7 +197,7 @@ export default function SoccerSimField() {
             key={`t2-${i}`}
             ref={(el) => (team2Ref.current[i] = el)}
             cx={p.x} cy={p.y} r="15"
-            fill="#aab031" stroke="#fff" strokeWidth="1"
+            fill="#b4bc18" stroke="#000000" strokeWidth="1"
           />
         ))}
         {team2cb.map((p, i) => (
@@ -205,7 +205,7 @@ export default function SoccerSimField() {
             key={`t2-${i}`}
             ref={(el) => (team2cbRef.current[i] = el)}
             cx={p.x} cy={p.y} r="15"
-            fill="#aab031" stroke="#fff" strokeWidth="1"
+            fill="#b4bc18" stroke="#000000" strokeWidth="1"
           />
         ))}
         {goalie.map((p, i) => (
@@ -213,7 +213,7 @@ export default function SoccerSimField() {
             key={`t2-${i}`}
             ref={(el) => (goalieref.current[i] = el)}
             cx={p.x} cy={p.y} r="15"
-            fill="#4c2366" stroke="#fff" strokeWidth="1"
+            fill="#4b2066" stroke="#000000" strokeWidth="1"
           />
         ))}
 
@@ -223,8 +223,8 @@ export default function SoccerSimField() {
           cx={team2[0].x}
           cy={team2[0].y}
           r="8"
-          fill="#fff"
-          stroke="#000"
+          fill="rgb(193, 193, 193)"
+          stroke="#000000"
           strokeWidth="1"
         />
       </svg>

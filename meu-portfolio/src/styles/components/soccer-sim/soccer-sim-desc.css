@@ -1,0 +1,26 @@
+/* Estilização do componente SoccerSimDesc */
+.soccer-sim-desc p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-soft);
+  text-align: justify;
+  
+  /* Um fundo levemente mais escuro que o card para dar profundidade */
+  background: rgba(0, 0, 0, 0.2);
+  padding: 15px 20px;
+  border-radius: 12px;
+  border-left: 4px solid var(--primary); /* Detalhe lateral com a cor primária */
+  
+  margin: 15px 0 25px 0;
+  
+  
+  /* Garante que o texto fique acima das shapes de fundo */
+  position: relative;
+  z-index: var(--z-content);
+}
+
+/* Efeito de destaque em palavras-chave (opcional) */
+.soccer-sim-desc p strong {
+  color: var(--primary);
+  font-weight: 600;
+}

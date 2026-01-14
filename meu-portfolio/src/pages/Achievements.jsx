@@ -9,14 +9,14 @@ export default function Achievements() {
 
   const achievements = [
     {
-      title: "Certificação React",
-      description: "Curso completo de React com Hooks e Context API",
-      color: "#7c7cff",
-    },
-    {
       title: "Soccer Simulation 2D",
       description: "",
       color: "#4caf50",
+    },
+    {
+      title: "Olimpíada Brasileira de Matemática",
+      description: "Curso completo de React com Hooks e Context API",
+      color: "#7c7cff",
     },
   ];
 
